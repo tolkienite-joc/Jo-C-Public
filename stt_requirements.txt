@@ -1,0 +1,25 @@
+# Jo-C STT System Requirements
+# Local Faster Whisper STT Implementation
+
+# Core STT dependencies
+faster-whisper>=0.10.0
+pyaudio>=0.2.11
+numpy>=1.21.0
+
+# Optional GPU acceleration (uncomment if you have CUDA GPU)
+# torch>=2.0.0
+# torchaudio>=2.0.0
+
+# Audio processing
+soundfile>=0.12.1
+librosa>=0.10.0
+
+# Voice Activity Detection (optional enhancement)
+webrtcvad>=2.0.10
+
+# Global hotkey support for system-wide Alt key detection
+pynput>=1.7.6
+keyboard>=1.13.14  # Backup hotkey detection for improved reliability
+
+# Install command:
+# pip install -r stt_requirements.txt

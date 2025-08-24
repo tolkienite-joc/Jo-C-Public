@@ -1,0 +1,24 @@
+{
+  "users": {
+    "user_001_primary_user": {
+      "primary_name": "Your Name Here",
+      "created": "2025-01-01T00:00:00.000000",
+      "platforms": {
+        "desktop": "primary"
+      },
+      "memory_files": [],
+      "relationship_level": "new",
+      "preferences": {}
+    }
+  },
+  "platform_mappings": {
+    "desktop": {
+      "primary": "user_001_primary_user"
+    },
+    "discord": {},
+    "voice": {},
+    "web": {}
+  },
+  "memory_mappings": {},
+  "version": "2.0"
+}
